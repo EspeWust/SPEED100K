@@ -2,21 +2,24 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>SPEED 100K — TrackMania Forever</title>
-  <meta property="og:title" content="SPEED 100K — TrackMania Forever">
-  <meta property="og:description" content="Add SPEED 100K to your Favourites or join directly in TrackMania Forever.">
+  <title>SPEED 100K — Add to Favourites</title>
+  <meta property="og:title" content="SPEED 100K — Add to Favourites">
+  <meta property="og:description" content="Add SPEED 100K to your TrackMania Forever Favourites.">
   <style>
     body { font-family: sans-serif; background: #111; color: #eee; text-align: center; padding: 60px 20px; }
-    a.btn { display: inline-block; margin: 12px 6px; padding: 14px 24px; background: #2b8a3e; color: #fff; text-decoration: none; border-radius: 6px; font-weight: bold; }
-    a.btn.join { background: #1c7ed6; }
+    a.btn { display: inline-block; margin: 14px 0; padding: 14px 24px; background: #2b8a3e; color: #fff; text-decoration: none; border-radius: 6px; font-weight: bold; }
     code { display: inline-block; margin-top: 10px; padding: 6px 10px; background: #222; border-radius: 4px; }
   </style>
+  <script>
+    window.onload = function () {
+      window.location.href = "tmtp://#addfavourite=speed100k";
+    };
+  </script>
 </head>
 <body>
-  <h2>SPEED 100K</h2>
-  <p>Choose an action below to open TrackMania Forever:</p>
+  <h2>SPEED 100K — Add to Favourites</h2>
+  <p>If TrackMania Forever did not prompt automatically, click below:</p>
   <a class="btn" href="tmtp://#addfavourite=speed100k">Add to Favourites</a>
-  <a class="btn join" href="tmtp://#join=speed100k">Direct Join</a>
   <p>Or paste into the in-game Explorer address bar:<br>
   <code>tmtp://#addfavourite=speed100k</code></p>
 </body>
